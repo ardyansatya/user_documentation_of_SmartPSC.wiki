@@ -21,7 +21,7 @@ Langkah untuk menyiapkan data faskes adalah sebagai berikut:
 4. Klik tombol Insert Data untuk mulai menambahkan data seluruh faskes yang ada dalam cakupan wilayah operasional PSC 119 anda.
 5. Pada Form yang tersedia, isilah data faskes pada kolom input.
    | Information Type | Description |
-   | - | - |
+    --- | --- 
    | Nama | Isilah dengan nama resmi faskes. Cth: RSUD Cililin. | 
    | Kategori | Tentukan kategori faskes. Cth: Rumah Sakit. |
    |          | Lis kategori yang tersedia antara lain: |

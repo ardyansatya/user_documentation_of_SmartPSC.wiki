@@ -6,9 +6,9 @@ Persiapan awal dapat dilakukan oleh peran Admin Command Center. Admin dapat logi
 Persiapan awal terdiri dari 3 langkah. Lakukan langkah-langkah persiapan awal ini secara berurutan.
 
 ## Daftar Konten:
-1. [Menyiapkan Data Faskes](#1.-Menyiapkan-Data-Faskes)
-2. [Menyiapkan Data Resources](#2.-Menyiapkan-Data-Resources)
-3. [Menyiapkan Data Personil](#3.-Menyiapkan-Data-Personil)
+1. [Menyiapkan Data Faskes](##1.-Menyiapkan-Data-Faskes)
+2. [Menyiapkan Data Resources](##2.-Menyiapkan-Data-Resources)
+3. [Menyiapkan Data Personil](##3.-Menyiapkan-Data-Personil)
 
 ## 1. Menyiapkan Data Faskes
 
